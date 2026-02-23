@@ -4,6 +4,7 @@ import { CarDetails } from './CarDetails.jsx'
 import { CarList } from '../cmps/CarList.jsx'
 import { CarFilter } from '../cmps/CarFilter.jsx'
 import { carService } from '../services/car.service.js'
+import { showErrorMsg, showSuccessMsg } from '../services/event-bus.service.js'
 
 export function CarIndex() {
     const [ cars, setCars ] = useState(null)
@@ -24,7 +25,9 @@ export function CarIndex() {
             .then(() => {
                 setCars(prev => prev.filter(car => car.id !== carId))
                 onClearFilter()
+                showSuccessMsg(`Car ${carId} removed`)
             })
+            .catch(err => showErrorMsg(`Couldn't remove ${carId} - ${err}`))
     }
 
     function onSelectCar(car) {
