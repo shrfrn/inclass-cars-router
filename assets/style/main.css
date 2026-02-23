@@ -12,5 +12,6 @@
 @import "cmps/Home.css";
 @import "cmps/AppHeader.css";
 @import "cmps/CarIndex.css";
+@import "cmps/CarDetails.css";
 @import "cmps/CarFilter.css";
 @import "cmps/UserMsg.css";

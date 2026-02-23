@@ -1,0 +1,12 @@
+.car-details img {
+    height: 30vh;
+}
+
+.car-details nav {
+    display: flex;
+    align-items: center;
+}
+
+.car-details nav a:last-child {
+    margin-inline-start: auto;
+}
