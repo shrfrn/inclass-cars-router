@@ -6,6 +6,7 @@ import { Home } from './pages/Home.jsx'
 import { About } from './pages/About.jsx'
 import { CarIndex } from './pages/CarIndex.jsx'
 import { CarDetails } from './pages/CarDetails.jsx'
+import { CarEdit } from './pages/CarEdit.jsx'
 
 export function RootCmp() {
 	return (
@@ -17,6 +18,7 @@ export function RootCmp() {
 						<Route path="/" element={<Home />} />
 						<Route path="/about" element={<About />} />
 						<Route path="/car" element={<CarIndex />} />
+						<Route path="/car/edit" element={<CarEdit />} />
 						<Route path="/car/:id" element={<CarDetails />} />
 					</Routes>
 				</main>
