@@ -1,3 +1,4 @@
+const { Link } = ReactRouterDOM
 import { CarPreview } from '../cmps/CarPreview.jsx'
 
 export function CarList({ cars, onRemoveCar, onSelectCar }) {
@@ -7,7 +8,7 @@ export function CarList({ cars, onRemoveCar, onSelectCar }) {
                 <CarPreview car={car} />
                 
                 <div className="actions">
-                    <button onClick={() => onSelectCar(car)} className="btn-details">Details</button>
+                    <Link to={`/car/${car.id}`}><button className="btn-details">Details</button></Link>
                     <button onClick={() => onRemoveCar(car.id)} className="btn-remove">x</button>
                 </div>
             </li>)}
