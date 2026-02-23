@@ -8,17 +8,17 @@ import { CarIndex } from './pages/CarIndex.jsx'
 
 export function RootCmp() {
 	return (
-		<section className="app main-layout">
-			{/* <AppHeader page={page} onSetPage={setPage} /> */}
-			<main>
-				<Router>
+		<Router>
+			<section className="app main-layout">
+				<AppHeader />
+				<main>
 					<Routes>
 						<Route path="/" element={<Home />} />
 						<Route path="/about" element={<About />} />
 						<Route path="/car" element={<CarIndex />} />
 					</Routes>
-				</Router>
-			</main>
-		</section>
+				</main>
+			</section>
+		</Router>
 	)
 }

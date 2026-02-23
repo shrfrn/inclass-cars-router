@@ -19,11 +19,12 @@
     gap: 15px;
 }
 
+a:not(last-child) {
+    margin-inline-end: 1rem;
+}
 
 a.active {
-    color: rgb(241, 212, 241);
-    font-weight: 600;
-    text-decoration: underline;
+    color: var(--clr2bg);
 }
 
 
