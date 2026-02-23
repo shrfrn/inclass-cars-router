@@ -1,0 +1,47 @@
+.car-list ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1em;
+
+    padding: 0;
+    list-style: none;
+}
+
+.car-list li {
+    display: grid;
+    align-items: center;
+
+    padding: 1em;
+    background-color: var(--clr1bg-light);
+}
+
+.car-list li > * {
+    margin: 0;
+}
+
+.car-list li img {
+    justify-self: center;
+    max-width: 80%;
+    transition: 600ms;
+}
+
+.car-list li:hover img {
+    rotate: -10deg;
+}
+
+.car-list li .actions {
+    display: flex;
+    justify-content: end;
+}
+
+.car-list li .btn-remove {
+    margin-inline-start: auto;
+}
+
+.loader {
+    text-align: center;
+}
+
+.loader img {
+    margin-block-start: 200px;
+}
