@@ -19,6 +19,7 @@ export function RootCmp() {
 						<Route path="/about" element={<About />} />
 						<Route path="/car" element={<CarIndex />} />
 						<Route path="/car/edit" element={<CarEdit />} />
+						<Route path="/car/edit/:id" element={<CarEdit />} />
 						<Route path="/car/:id" element={<CarDetails />} />
 					</Routes>
 				</main>

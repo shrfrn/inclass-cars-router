@@ -1,12 +1,20 @@
 import { carService } from '../services/car.service.js'
 
-const { useState } = React
-const { useNavigate } = ReactRouterDOM
+const { useState, useEffect } = React
+const { useParams, useNavigate, Link } = ReactRouterDOM
 
 export function CarEdit() {
 	const [car, setCar] = useState(carService.getEmptyCar())
 
+    const params = useParams()
     const navigate = useNavigate()
+
+    useEffect(() => {
+        if (params.id) {
+            carService.get(params.id)
+                .then(setCar)
+        }
+    }, [])
 
     function handleChange({ target }) {
         const { type, name, value } = target
@@ -41,6 +49,7 @@ export function CarEdit() {
             value={car.maxSpeed || ''}
             onChange={handleChange}/>
 
+        <Link to="/car"><button type="button">Cancel</button></Link>
         <button>Save</button>
     </form>
 }

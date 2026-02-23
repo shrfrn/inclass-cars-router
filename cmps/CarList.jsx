@@ -9,6 +9,7 @@ export function CarList({ cars, onRemoveCar, onSelectCar }) {
                 
                 <div className="actions">
                     <Link to={`/car/${car.id}`}><button className="btn-details">Details</button></Link>
+                    <Link to={`/car/edit/${car.id}`}><button className="btn-edit">Edit</button></Link>
                     <button onClick={() => onRemoveCar(car.id)} className="btn-remove">x</button>
                 </div>
             </li>)}
